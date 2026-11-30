@@ -29,9 +29,11 @@
 
 Make sure you have Java (JDK 17 or newer) installed.
 
+From the repository root:
+
 ```bash
-javac AsteroidHunter.java
-java AsteroidHunter
+javac -d out src/AsteroidHunter.java
+java -cp out AsteroidHunter
 ```
 
 > Alternatively, use your favorite IDE (IntelliJ IDEA, VS Code) to run the project.
